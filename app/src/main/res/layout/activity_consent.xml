@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Consentimiento informado"
+            android:textSize="25sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginBottom="20dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Antes de utilizar el reconocimiento facial, lee la siguiente información."
+            android:textSize="16sp"
+            android:layout_marginBottom="20dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="1. Información recopilada"
+            android:textStyle="bold"
+            android:textSize="18sp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="La aplicación utiliza imágenes de tu rostro para generar información biométrica que permita realizar una verificación de identidad."
+            android:textSize="15sp"
+            android:layout_marginBottom="16dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="2. Finalidad"
+            android:textStyle="bold"
+            android:textSize="18sp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Los datos faciales se utilizarán exclusivamente para el registro y la verificación de identidad dentro de este proyecto académico."
+            android:textSize="15sp"
+            android:layout_marginBottom="16dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="3. Almacenamiento y procesamiento"
+            android:textStyle="bold"
+            android:textSize="18sp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="El procesamiento facial se realiza en el dispositivo. En esta versión del prototipo, el almacenamiento biométrico todavía no cuenta con cifrado implementado. No utilices datos faciales reales hasta completar y verificar esa protección."
+            android:textSize="15sp"
+            android:layout_marginBottom="16dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="4. Participación voluntaria"
+            android:textStyle="bold"
+            android:textSize="18sp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Tu participación es voluntaria. Puedes rechazar el registro y solicitar que tus datos biométricos sean eliminados. La aplicación debe ofrecer un mecanismo para hacerlo."
+            android:textSize="15sp"
+            android:layout_marginBottom="20dp" />
+
+        <CheckBox
+            android:id="@+id/cbConsent"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="He leído y comprendido la información anterior y acepto participar voluntariamente."
+            android:textSize="15sp"
+            android:layout_marginBottom="20dp" />
+
+        <Button
+            android:id="@+id/btnAcceptConsent"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Aceptar y continuar"
+            android:enabled="false" />
+
+        <Button
+            android:id="@+id/btnDeclineConsent"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="No acepto"
+            android:layout_marginTop="10dp" />
+
+    </LinearLayout>
+
+</ScrollView>
